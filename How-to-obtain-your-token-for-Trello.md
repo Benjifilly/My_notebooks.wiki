@@ -22,4 +22,4 @@
 
 8. You can now use the API key and API token to make requests to the Trello API. For example, you can use the following URL to retrieve information about your Trello user:
 
-PS: Please note that you should replace YOUR_API_KEY with your actual API key obtained from Trello. Also, make sure to include the necessary query parameters such as expiration, name, scope, and response_type to customize the token generation according to your requirements.
+**Note**: Please note that you should replace YOUR_API_KEY with your actual API key obtained from Trello. Also, make sure to include the necessary query parameters such as expiration, name, scope, and response_type to customize the token generation according to your requirements.
